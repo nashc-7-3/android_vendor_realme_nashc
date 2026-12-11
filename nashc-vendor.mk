@@ -447,7 +447,6 @@ PRODUCT_PACKAGES += \
     libvp8enc_sa.ca7 \
     libvp9dec_sa.ca7 \
     libvpud_vcodec \
-    libaudiopreprocessing_mtk \
     vendor.mediatek.hardware.audio@7.1 \
     vendor.mediatek.hardware.rcs@2.0 \
     APUWareUtilsServer \

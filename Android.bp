@@ -2676,33 +2676,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libaudiopreprocessing_mtk",
-    owner: "realme",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/soundfx/libaudiopreprocessing_mtk.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    relative_install_path: "soundfx",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "vendor.mediatek.hardware.audio@7.1",
     owner: "realme",
     strip: {
@@ -2733,8 +2706,6 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
-
 
 cc_prebuilt_library_shared {
     name: "vendor.mediatek.hardware.rcs@2.0",
@@ -18453,7 +18424,7 @@ cc_prebuilt_library_shared {
                 "libwpfa",
                 "libnvram",
                 "libaedv",
-                "libbinder-v33",
+                "libbinder",
                 "libmipc",
                 "libc++",
                 "libc",
@@ -21747,7 +21718,7 @@ cc_prebuilt_library_shared {
                 "android.hardware.radio.config@1.3",
                 "vendor.mediatek.hardware.mtkradioex@3.0",
                 "vendor.oplus.hardware.appradio@1.0",
-                "libbinder-v33",
+                "libbinder",
                 "libhidlbase",
                 "libhidltransport",
                 "libaedv",
@@ -23606,9 +23577,6 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
-
-
 
 cc_prebuilt_library_shared {
     name: "vendor.mediatek.hardware.power@2.0",
