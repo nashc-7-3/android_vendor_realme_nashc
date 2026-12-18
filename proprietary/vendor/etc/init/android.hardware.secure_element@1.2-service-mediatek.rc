@@ -2,3 +2,6 @@ service mtk_secure_element_hal_service /vendor/bin/hw/android.hardware.secure_el
     class hal
     user secure_element
     group secure_element
+    # Allow the optional service to probe once. A failed probe should not
+    # repeatedly start Android's updatable-component crash handling.
+    oneshot
