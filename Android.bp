@@ -18405,6 +18405,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libmtk-ril.so",
             ],
             shared_libs: [
+                "libutils",
                 "libmtkutils",
                 "librilfusion",
                 "libmtknetutils",
@@ -21189,6 +21190,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libmtkutils.so",
             ],
             shared_libs: [
+                "libutils",
                 "libmtkcutils",
                 "libmtkproperty",
                 "libmtkrillog",
@@ -21700,6 +21702,7 @@ cc_prebuilt_library_shared {
                 "libmtkhardware_legacy",
                 "libmtkrilutils",
                 "libmtkproperty",
+                "libutils",
                 "libmtkutils",
                 "libmtkconfigutils",
                 "libbinder_ndk",
@@ -22135,6 +22138,7 @@ cc_prebuilt_library_shared {
                 "libmtkcutils",
                 "libmtkrillog",
                 "libmtknetcap",
+                "libutils",
                 "libmtkutils",
                 "libccci_util",
                 "libc++",
